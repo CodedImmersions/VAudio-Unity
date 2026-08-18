@@ -1,5 +1,5 @@
 # Vercidium Audio for Unity
-A plugin for Vercidium Audio that enables compatibilty with Unity.
+A plugin for Vercidium Audio that enables compatibility with Unity.
 
 > [!IMPORTANT]  
 > This plugin is under development and will be released soon.
@@ -16,5 +16,5 @@ This plugin requires the following:
 
 
 ## Disclaimer
-This project is not associated with Vercidium Audio or Vercidium in any way.<br>
+This project is not associated with Vercidium Audio or Vercidium Pty Ltd in any way.<br>
 By using this plugin, you agree to the [Vercidium Audio EULA](https://vercidium.com/eula).
