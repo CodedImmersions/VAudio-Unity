@@ -8,7 +8,7 @@ type: Bug
 
 ---
 
-**I have checked all issues, both in the vercidium-audio/support repo **
+**I have checked all issues, both in the vercidium-audio/support repo**
 **as well as this repo, to see if this bug has already been reported.**
 - [ ] I agree
 <!-- Put an x into the brackets to make the box checked, like so: [X] -->
