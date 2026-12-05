@@ -1,0 +1,23 @@
+{
+  "name": "VAudioUnity.Editor",
+  "rootNamespace": "VAudioUnity.Editor",
+  "references": [
+    "VAudioUnity",
+    "vaudionativewrapper",
+    "VAudioUnity.Editor.PluginManager"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "UNITY_2021_3_OR_NEWER",
+    "VAUDIO_PLUGIN_IMPORTED"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

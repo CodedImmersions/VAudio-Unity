@@ -1,0 +1,25 @@
+{
+  "name": "VAudioUnity",
+  "rootNamespace": "VAudioUnity",
+  "references": [
+    "vaudionativewrapper"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": true,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "UNITY_2021_3_OR_NEWER",
+    "VAUDIO_PLUGIN_IMPORTED"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.modules.physics2d",
+      "expression": "",
+      "define": "UNITY_2D_MODULE_ACTIVE"
+    }
+  ],
+  "noEngineReferences": false
+}
